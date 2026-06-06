@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "skills": {
+    "tuya-ipc-panel-template": {
+      "source": "developer.tuya.com",
+      "sourceType": "well-known",
+      "computedHash": "4228fd442dafa273a68fc8eece4add08f6c9e7de2eb797fc1ead6a5aa0c0c170"
+    }
+  }
+}
